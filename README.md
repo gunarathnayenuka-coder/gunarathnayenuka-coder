@@ -1,30 +1,26 @@
 <div align="center">
 
-# Yenuka Gunarathna
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E9AA7,100:00D9C0&height=220&section=header&text=Yenuka%20Gunarathna&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Secure%20Full-Stack%20Developer%20%E2%80%A2%20AppSec%20%E2%80%A2%20Cybersecurity%20Research&descAlignY=60&descSize=16&animation=fadeIn" alt="Yenuka Gunarathna Header Banner" />
 
-### Secure Full-Stack Developer · Application Security · Cybersecurity Research
-
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00D9C0&center=true&vCenter=true&width=720&lines=Secure+Full-Stack+Development;Web+Application+Security+%26+API+Testing;Ethical+Hacking+Labs+%7C+Responsible+Research;Build+%E2%80%A2+Test+%E2%80%A2+Harden+%E2%80%A2+Repeat" alt="Typing animation: development and security focus" />
-</p>
-
-**I build web applications with security in mind — from clean APIs and reliable data flows to practical security testing and hardening.**
+<a href="https://github.com/gunarathnayenuka-coder">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1100&color=00D9C0&center=true&vCenter=true&width=760&lines=Secure+Full-Stack+Development;Web+Application+Security+%26+API+Testing;Ethical+Hacking+Labs+%7C+Responsible+Research;Build+%E2%80%A2+Test+%E2%80%A2+Harden+%E2%80%A2+Repeat" alt="Typing animation: development and security focus" />
+</a>
 
 <p>
   <a href="https://github.com/gunarathnayenuka-coder">
-    <img src="https://img.shields.io/badge/GitHub-gunarathnayenuka--coder-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-gunarathnayenuka--coder-0F172A?style=for-the-badge&logo=github&logoColor=00D9C0" alt="GitHub profile" />
   </a>
   <a href="https://github.com/gunarathnayenuka-coder?tab=achievements">
     <img src="https://img.shields.io/badge/GitHub-Achievements-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Achievements" />
   </a>
   <a href="https://tryhackme.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/TryHackMe-Cybersecurity%20Labs-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+    <img src="https://img.shields.io/badge/TryHackMe-Security%20Labs-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
   <a href="https://www.intigriti.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty%20Platform-172B4D?style=for-the-badge&logo=target&logoColor=white" alt="Intigriti" />
+    <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty-172B4D?style=for-the-badge&logo=target&logoColor=white" alt="Intigriti" />
   </a>
   <a href="https://www.cisco.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Cisco-Networking%20%26%20Security-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+    <img src="https://img.shields.io/badge/Cisco-Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
   </a>
 </p>
 
@@ -36,47 +32,99 @@
   <a href="https://github.com/gunarathnayenuka-coder?tab=repositories">
     <img src="https://img.shields.io/github/stars/gunarathnayenuka-coder?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=flat-square&color=F59E0B&logo=github" alt="GitHub stars" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Sri%20Lanka-0E9AA7?style=flat-square" alt="Location: Sri Lanka" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AppSec-1F2937?style=flat-square" alt="Focus: Full-Stack and AppSec" />
+  <img src="https://img.shields.io/badge/Location-Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0-0E9AA7?style=flat-square" alt="Location: Sri Lanka" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AppSec-1E293B?style=flat-square" alt="Focus: Full-Stack and AppSec" />
 </p>
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-I’m a Sri Lanka–based developer interested in building dependable software and understanding how to secure it. My work and learning combine **full-stack development, web application security, ethical hacking labs, and networking fundamentals**.
+```ts
+const yenuka = {
+  role: "Secure Full-Stack Developer & Cybersecurity Researcher",
+  location: "Sri Lanka 🇱🇰",
+  focus: [
+    "Full-Stack Web Engineering",
+    "Web & API Application Security",
+    "Ethical Hacking Labs & Bug Bounty Methodology",
+    "Networking Fundamentals (TCP/IP, DNS, Defense)"
+  ],
+  philosophy: "Build it well. Test it carefully. Fix what the evidence shows.",
+  ethics: "Authorized testing only — reproducible proof over assumptions."
+};
+```
 
-- 💻 **Engineering:** Building web apps, REST APIs, database-backed features, and maintainable interfaces.
-- 🛡️ **Application Security:** Learning and testing common web risks, including broken access control, injection, cross-site scripting (XSS), and authentication/session weaknesses.
-- 🎯 **Security Practice:** Working through hands-on labs and responsible vulnerability-research workflows.
-- 🌐 **Networking:** Studying TCP/IP, DNS, routing, network troubleshooting, and defensive security concepts.
-- 🇱🇰 **Location:** Sri Lanka.
+I build modern web applications with security engineered from day one — combining **clean full-stack architecture, practical OWASP testing, ethical hacking labs, and networking fundamentals**.
 
-> **My approach:** Build it well. Test it carefully. Fix what the evidence shows. Never claim a security finding without reproducible evidence.
+---
 
-## 🛡️ Cybersecurity Focus
+## 🏆 GitHub Achievements
 
-| Area | What I practise and study |
-|---|---|
-| Web Application Security | OWASP Top 10 concepts, access-control testing, XSS, SQL injection, CSRF, SSRF concepts, and secure input handling |
-| API Security | Authentication and authorization checks, object-level access control, rate limiting, validation, and error handling |
-| Security Testing | Burp Suite, OWASP ZAP, browser developer tools, and evidence-based reporting in authorized environments |
-| Network Security | Nmap, Wireshark, TCP/IP, DNS, port/service discovery, and basic network defense |
-| Linux & Scripting | Kali Linux, Linux command line, Python, and Bash fundamentals |
-| Secure Development | Secure defaults, least privilege, dependency updates, secrets management, security headers, and safer error handling |
-| Bug Bounty Methodology | Scope review, reproducible proof of concept, impact assessment, clear reports, and responsible disclosure |
+<div align="center">
 
-**Ethics first:** I perform security testing only on systems I own or have explicit permission to assess, and within each program’s published scope and rules.
+### ✨ Unlocked on GitHub
 
-## 💻 Development Stack
+<table>
+  <tr>
+    <td align="center" width="260">
+      <a href="https://github.com/gunarathnayenuka-coder?achievement=pull-shark&tab=achievements">
+        <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="96" alt="Achievement: Pull Shark" />
+        <br />
+        <strong>Pull Shark</strong>
+      </a>
+      <br />
+      <img src="https://img.shields.io/badge/Status-Unlocked-10B981?style=flat-square" alt="Unlocked" />
+      <br />
+      <sub>Opened pull requests that have been merged</sub>
+    </td>
+    <td align="center" width="260">
+      <a href="https://github.com/gunarathnayenuka-coder?achievement=yolo&tab=achievements">
+        <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="96" alt="Achievement: YOLO" />
+        <br />
+        <strong>YOLO</strong>
+      </a>
+      <br />
+      <img src="https://img.shields.io/badge/Status-Unlocked-10B981?style=flat-square" alt="Unlocked" />
+      <br />
+      <sub>Merged a pull request without a code review</sub>
+    </td>
+  </tr>
+</table>
+
+### 🎯 Next Achievement Goals
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,tailwind,php,laravel,mysql,mongodb,git,github,linux,bash,vscode,postman" alt="Development tools and technologies" />
+  <img src="https://img.shields.io/badge/Quickdraw-Target-334155?style=for-the-badge&logo=github&logoColor=00D9C0" alt="Quickdraw Target" />
+  <img src="https://img.shields.io/badge/Pull%20Shark%20x2-Target-334155?style=for-the-badge&logo=github&logoColor=00D9C0" alt="Pull Shark x2 Target" />
+  <img src="https://img.shields.io/badge/Pair%20Extraordinaire-Target-334155?style=for-the-badge&logo=github&logoColor=00D9C0" alt="Pair Extraordinaire Target" />
+  <img src="https://img.shields.io/badge/Starstruck-Target-334155?style=for-the-badge&logo=github&logoColor=00D9C0" alt="Starstruck Target" />
+  <img src="https://img.shields.io/badge/Galaxy%20Brain-Target-334155?style=for-the-badge&logo=github&logoColor=00D9C0" alt="Galaxy Brain Target" />
 </p>
 
-### Languages
+<p>
+  <a href="https://github.com/gunarathnayenuka-coder?tab=achievements">
+    <img src="https://img.shields.io/badge/View%20Live%20Achievements%20Tab-0F172A?style=for-the-badge&logo=github&logoColor=00D9C0" alt="View all GitHub Achievements" />
+  </a>
+</p>
+
+</div>
+
+---
+
+## 💻 Tech Stack & Security Toolkit
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,tailwind,php,laravel,mysql,mongodb,git,github,linux,bash,vscode,postman&perline=10" alt="Development tools and technologies" />
+</div>
+
+<br />
+
+<div align="center">
+
+**Languages**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -88,7 +136,7 @@ I’m a Sri Lanka–based developer interested in building dependable software a
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
-### Frameworks & Libraries
+**Frameworks & Libraries**
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -99,7 +147,7 @@ I’m a Sri Lanka–based developer interested in building dependable software a
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
 </p>
 
-### Databases & Dev Tools
+**Databases & Dev Tools**
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -111,7 +159,7 @@ I’m a Sri Lanka–based developer interested in building dependable software a
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-### Security & Networking Toolkit
+**Security & Networking Toolkit**
 
 <p>
   <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
@@ -123,96 +171,128 @@ I’m a Sri Lanka–based developer interested in building dependable software a
   <img src="https://img.shields.io/badge/OWASP%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP Top 10" />
 </p>
 
-## 🔬 How I Approach a Security Review
+</div>
 
-1. **Understand the application** — map routes, roles, trust boundaries, and data flows.
-2. **Define authorization and scope** — test only approved assets and accounts.
-3. **Check controls** — review authentication, access control, validation, sessions, rate limits, dependencies, and security headers.
-4. **Reproduce safely** — use minimal, non-destructive test cases and capture clear evidence.
-5. **Report and remediate** — explain impact, reproduction steps, severity rationale, and practical fixes.
-6. **Retest** — verify that the fix addresses the root cause and does not break expected functionality.
+---
 
-## 🚀 Projects & Engineering Work
+## 🛡️ Cybersecurity Focus
 
-| Project | What it demonstrates |
+| Domain | Core Practice & Research |
 |---|---|
-| [CodeAlpha Social Media Platform](https://github.com/gunarathnayenuka-coder/CodeAlpha_SocialMediaPlatform) | Full-stack development practice, application workflows, and an opportunity to document security controls and testing. |
-| [Commerce Store](https://github.com/gunarathnayenuka-coder/commerce-store) | E-commerce development practice, catalog and checkout workflows, and data-handling considerations. |
-| [Property Management](https://github.com/gunarathnayenuka-coder/property-new) | Web application development and responsive UI implementation. |
+| **Web App Security** | OWASP Top 10, Broken Access Control, XSS, SQLi, CSRF, SSRF, and secure input handling |
+| **API Security** | AuthN/AuthZ validation, BOLA/IDOR checks, rate limiting, and hardened error handling |
+| **Security Testing** | Burp Suite, OWASP ZAP, browser DevTools, and evidence-backed reporting in authorized labs |
+| **Network Security** | Nmap, Wireshark, TCP/IP, DNS, service discovery, and foundational network defense |
+| **Linux & Scripting** | Kali Linux, Bash automation, and Python tooling for development and testing |
+| **Secure Engineering** | Least privilege, secrets hygiene, security headers, dependency auditing, and safe defaults |
 
-### What I aim to demonstrate in each repository
+<details>
+<summary><b>🔬 How I Approach a Security Review (click to expand)</b></summary>
 
-- A clear README with setup instructions, architecture, and screenshots where useful.
-- Environment variables for secrets; never commit passwords, API keys, tokens, or production data.
-- Input validation, authorization checks, and safe error handling.
-- Tests, dependency management, and documented limitations.
-- A security section describing what was tested, what was not tested, and any remaining risks.
+1. **Map the application** — understand routes, roles, trust boundaries, and data flows.
+2. **Verify scope & authorization** — test strictly within approved assets and program rules.
+3. **Audit controls** — check authentication, authorization, sessions, validation, rate limits, dependencies, and headers.
+4. **Reproduce safely** — build minimal, non-destructive proof-of-concept steps with clear evidence.
+5. **Report & remediate** — document impact, reproduction steps, severity rationale, and practical fixes.
+6. **Retest** — verify the root cause is resolved without breaking functionality.
 
-## 🏆 GitHub Achievements
+</details>
 
-<div align="center">
+---
+
+## 🚀 Featured Projects
 
 <table>
   <tr>
-    <td align="center" width="220">
-      <a href="https://github.com/gunarathnayenuka-coder?achievement=pull-shark&tab=achievements">
-        <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="90" alt="Achievement: Pull Shark" />
-        <br />
-        <strong>Pull Shark</strong>
-      </a>
-      <br />
-      <sub>Opened pull requests that have been merged</sub>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/gunarathnayenuka-coder/CodeAlpha_SocialMediaPlatform">CodeAlpha Social Media Platform</a></h3>
+      <p>Full-stack social media web app featuring user authentication, profiles, posts, likes, comments, search, and notifications.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-Flask-3776AB?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Web" />
+      </p>
     </td>
-    <td align="center" width="220">
-      <a href="https://github.com/gunarathnayenuka-coder?achievement=yolo&tab=achievements">
-        <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO" />
-        <br />
-        <strong>YOLO</strong>
-      </a>
-      <br />
-      <sub>Merged a pull request without a code review</sub>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/gunarathnayenuka-coder/commerce-store">Commerce Store</a></h3>
+      <p>E-commerce web application focused on catalog browsing, checkout workflows, and secure data-handling practices.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Full--Stack-E--Commerce-0E9AA7?style=flat-square" alt="E-Commerce" />
+        <img src="https://img.shields.io/badge/Focus-Checkout%20%26%20Security-1E293B?style=flat-square" alt="Security Focus" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 <a href="https://github.com/gunarathnayenuka-coder/property-new">Property Management</a></h3>
+      <p>Modern responsive web application built for property listing, browsing, and management workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Web%20App-Responsive%20UI-2563EB?style=flat-square" alt="Responsive UI" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 <a href="https://github.com/gunarathnayenuka-coder?tab=repositories">Explore All Repositories</a></h3>
+      <p>Continuous hands-on practice across full-stack engineering, TryHackMe labs, Intigriti research, and Cisco networking.</p>
+      <p>
+        <img src="https://img.shields.io/badge/View%20All-Repositories-00D9C0?style=flat-square&logo=github&logoColor=0F172A" alt="All Repos" />
+      </p>
     </td>
   </tr>
 </table>
 
-<p>
-  <a href="https://github.com/gunarathnayenuka-coder?tab=achievements">
-    <img src="https://img.shields.io/badge/View%20All%20Achievements-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all GitHub Achievements" />
-  </a>
-</p>
+---
 
-</div>
-
-## 🎯 Learning & Community
-
-- **TryHackMe:** Hands-on security learning and lab-based practice.
-- **Intigriti:** Learning about responsible vulnerability research and bug bounty program requirements.
-- **Cisco:** Networking and security concepts, including TCP/IP and network defense.
-
-## 📈 GitHub Activity
+## 📊 GitHub Analytics Dashboard
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gunarathnayenuka-coder&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunarathnayenuka-coder&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gunarathnayenuka-coder&theme=tokyonight" alt="GitHub Profile Details & Contribution Graph" />
+
+<br />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gunarathnayenuka-coder&theme=tokyonight" alt="GitHub Stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gunarathnayenuka-coder&theme=tokyonight" alt="Repos per Language" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=gunarathnayenuka-coder&theme=tokyonight&hide_border=true&ring=00D9C0&fire=00D9C0&currStreakLabel=00D9C0" alt="GitHub Contribution Streak" />
+
 </div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=gunarathnayenuka-coder&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
-
-## 🤝 Connect
-
-- **GitHub:** [@gunarathnayenuka-coder](https://github.com/gunarathnayenuka-coder)
-- **Achievements:** [GitHub Achievements](https://github.com/gunarathnayenuka-coder?tab=achievements)
-- **Email:** [gunarathnayenuka@gmail.com](mailto:gunarathnayenuka@gmail.com)
-- **TryHackMe:** [Open TryHackMe](https://tryhackme.com)
-- **Intigriti:** [Open Intigriti](https://www.intigriti.com)
-- **Cisco:** [Cisco Networking & Security](https://www.cisco.com)
 
 ---
 
+## 🤝 Connect With Me
+
 <div align="center">
 
+<p>
+  <a href="https://github.com/gunarathnayenuka-coder">
+    <img src="https://img.shields.io/badge/GitHub-gunarathnayenuka--coder-0F172A?style=for-the-badge&logo=github&logoColor=00D9C0" alt="GitHub" />
+  </a>
+  <a href="https://github.com/gunarathnayenuka-coder?tab=achievements">
+    <img src="https://img.shields.io/badge/Achievements-View%20Badges-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Achievements" />
+  </a>
+  <a href="mailto:gunarathnayenuka@gmail.com">
+    <img src="https://img.shields.io/badge/Email-gunarathnayenuka%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p>
+  <a href="https://tryhackme.com" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/TryHackMe-Profile-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+  </a>
+  <a href="https://www.intigriti.com" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty-172B4D?style=for-the-badge&logo=target&logoColor=white" alt="Intigriti" />
+  </a>
+  <a href="https://www.cisco.com" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Cisco-Networking%20%26%20Security-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+  </a>
+</p>
+
+<br />
+
 **Secure by design. Curious by default. Evidence over assumptions.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9C0,50:0E9AA7,100:0F172A&height=110&section=footer" alt="Footer Wave" />
 
 </div>
