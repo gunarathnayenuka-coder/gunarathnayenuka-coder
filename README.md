@@ -14,6 +14,9 @@
   <a href="https://github.com/gunarathnayenuka-coder">
     <img src="https://img.shields.io/badge/GitHub-gunarathnayenuka--coder-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
+  <a href="https://github.com/gunarathnayenuka-coder?tab=achievements">
+    <img src="https://img.shields.io/badge/GitHub-Achievements-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Achievements" />
+  </a>
   <a href="https://tryhackme.com" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/TryHackMe-Cybersecurity%20Labs-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
@@ -27,6 +30,14 @@
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=gunarathnayenuka-coder&label=PROFILE%20VIEWS&color=0E9AA7&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/gunarathnayenuka-coder?tab=followers">
+    <img src="https://img.shields.io/github/followers/gunarathnayenuka-coder?label=Followers&style=flat-square&color=00D9C0&logo=github" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/gunarathnayenuka-coder?tab=repositories">
+    <img src="https://img.shields.io/github/stars/gunarathnayenuka-coder?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=flat-square&color=F59E0B&logo=github" alt="GitHub stars" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Sri%20Lanka-0E9AA7?style=flat-square" alt="Location: Sri Lanka" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AppSec-1F2937?style=flat-square" alt="Focus: Full-Stack and AppSec" />
 </p>
 
 </div>
@@ -65,15 +76,51 @@ I’m a Sri Lanka–based developer interested in building dependable software a
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,nodejs,express,tailwind,php,laravel,mysql,mongodb,git,github,linux,bash,vscode,postman" alt="Development tools and technologies" />
 </p>
 
+### Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
+
+### Frameworks & Libraries
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+</p>
+
+### Databases & Dev Tools
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
+
 ### Security & Networking Toolkit
 
 <p>
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
-  <img src="https://img.shields.io/badge/Nmap-214478?style=flat-square" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Cisco%20Networking-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco networking" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP" />
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Cisco%20Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco networking" />
+  <img src="https://img.shields.io/badge/OWASP%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP Top 10" />
 </p>
 
 ## 🔬 How I Approach a Security Review
@@ -86,8 +133,6 @@ I’m a Sri Lanka–based developer interested in building dependable software a
 6. **Retest** — verify that the fix addresses the root cause and does not break expected functionality.
 
 ## 🚀 Projects & Engineering Work
-
-> Keep only projects that are public and make sure each description matches the actual implementation. Replace or remove any row that does not apply.
 
 | Project | What it demonstrates |
 |---|---|
@@ -103,13 +148,46 @@ I’m a Sri Lanka–based developer interested in building dependable software a
 - Tests, dependency management, and documented limitations.
 - A security section describing what was tested, what was not tested, and any remaining risks.
 
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/gunarathnayenuka-coder?achievement=pull-shark&tab=achievements">
+        <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="90" alt="Achievement: Pull Shark" />
+        <br />
+        <strong>Pull Shark</strong>
+      </a>
+      <br />
+      <sub>Opened pull requests that have been merged</sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/gunarathnayenuka-coder?achievement=yolo&tab=achievements">
+        <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO" />
+        <br />
+        <strong>YOLO</strong>
+      </a>
+      <br />
+      <sub>Merged a pull request without a code review</sub>
+    </td>
+  </tr>
+</table>
+
+<p>
+  <a href="https://github.com/gunarathnayenuka-coder?tab=achievements">
+    <img src="https://img.shields.io/badge/View%20All%20Achievements-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all GitHub Achievements" />
+  </a>
+</p>
+
+</div>
+
 ## 🎯 Learning & Community
 
 - **TryHackMe:** Hands-on security learning and lab-based practice.
 - **Intigriti:** Learning about responsible vulnerability research and bug bounty program requirements.
 - **Cisco:** Networking and security concepts, including TCP/IP and network defense.
-
-*Add your public profile links, verified badges, completed paths, or earned certifications here when available.*
 
 ## 📈 GitHub Activity
 
@@ -125,6 +203,7 @@ I’m a Sri Lanka–based developer interested in building dependable software a
 ## 🤝 Connect
 
 - **GitHub:** [@gunarathnayenuka-coder](https://github.com/gunarathnayenuka-coder)
+- **Achievements:** [GitHub Achievements](https://github.com/gunarathnayenuka-coder?tab=achievements)
 - **Email:** [gunarathnayenuka@gmail.com](mailto:gunarathnayenuka@gmail.com)
 - **TryHackMe:** [Open TryHackMe](https://tryhackme.com)
 - **Intigriti:** [Open Intigriti](https://www.intigriti.com)
