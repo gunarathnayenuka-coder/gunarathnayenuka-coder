@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="100%" role="img" aria-label="Security Engineering Lifecycle: Discover, Assess, Remediate, Verify">
+  <defs>
+    <linearGradient id="pipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="stepBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A1424"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+  </style>
+
+  <!-- Connecting Rail -->
+  <line x1="140" y1="88" x2="1060" y2="88" stroke="url(#pipeGrad)" stroke-width="2" stroke-dasharray="6 5"/>
+
+  <!-- Step 01 -->
+  <g transform="translate(6, 12)">
+    <rect x="0" y="0" width="278" height="150" rx="10" fill="url(#stepBg)" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="20" y="18" width="44" height="24" rx="5" fill="#10B981" fill-opacity="0.16"/>
+    <text x="42" y="34" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="700" class="mono">01</text>
+    <text x="76" y="35" fill="#F8FAFC" font-size="15" font-weight="800" letter-spacing="1.2" class="mono">DISCOVER</text>
+    <text x="20" y="68" fill="#CBD5E1" font-size="12.5" class="sans">Map application architecture,</text>
+    <text x="20" y="88" fill="#CBD5E1" font-size="12.5" class="sans">endpoints, privilege roles,</text>
+    <text x="20" y="108" fill="#CBD5E1" font-size="12.5" class="sans">assets, and trust boundaries.</text>
+    <text x="20" y="134" fill="#10B981" font-size="10.5" class="mono">SURFACE &amp; ASSET MAPPING</text>
+  </g>
+
+  <!-- Step 02 -->
+  <g transform="translate(309, 12)">
+    <rect x="0" y="0" width="278" height="150" rx="10" fill="url(#stepBg)" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="20" y="18" width="44" height="24" rx="5" fill="#22D3EE" fill-opacity="0.16"/>
+    <text x="42" y="34" text-anchor="middle" fill="#67E8F9" font-size="11.5" font-weight="700" class="mono">02</text>
+    <text x="76" y="35" fill="#F8FAFC" font-size="15" font-weight="800" letter-spacing="1.2" class="mono">ASSESS</text>
+    <text x="20" y="68" fill="#CBD5E1" font-size="12.5" class="sans">Execute authorized reviews</text>
+    <text x="20" y="88" fill="#CBD5E1" font-size="12.5" class="sans">across auth, APIs, OWASP risks,</text>
+    <text x="20" y="108" fill="#CBD5E1" font-size="12.5" class="sans">and server configurations.</text>
+    <text x="20" y="134" fill="#22D3EE" font-size="10.5" class="mono">AUTHORIZED TESTING</text>
+  </g>
+
+  <!-- Step 03 -->
+  <g transform="translate(612, 12)">
+    <rect x="0" y="0" width="278" height="150" rx="10" fill="url(#stepBg)" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="20" y="18" width="44" height="24" rx="5" fill="#34D399" fill-opacity="0.16"/>
+    <text x="42" y="34" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="700" class="mono">03</text>
+    <text x="76" y="35" fill="#F8FAFC" font-size="15" font-weight="800" letter-spacing="1.2" class="mono">REMEDIATE</text>
+    <text x="20" y="68" fill="#CBD5E1" font-size="12.5" class="sans">Prioritize real impact and</text>
+    <text x="20" y="88" fill="#CBD5E1" font-size="12.5" class="sans">engineer root-cause code,</text>
+    <text x="20" y="108" fill="#CBD5E1" font-size="12.5" class="sans">header, and host fixes.</text>
+    <text x="20" y="134" fill="#34D399" font-size="10.5" class="mono">CODE &amp; INFRA HARDENING</text>
+  </g>
+
+  <!-- Step 04 -->
+  <g transform="translate(915, 12)">
+    <rect x="0" y="0" width="278" height="150" rx="10" fill="url(#stepBg)" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="20" y="18" width="44" height="24" rx="5" fill="#10B981" fill-opacity="0.16"/>
+    <text x="42" y="34" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="700" class="mono">04</text>
+    <text x="76" y="35" fill="#F8FAFC" font-size="15" font-weight="800" letter-spacing="1.2" class="mono">VERIFY</text>
+    <text x="20" y="68" fill="#CBD5E1" font-size="12.5" class="sans">Retest patched controls,</text>
+    <text x="20" y="88" fill="#CBD5E1" font-size="12.5" class="sans">confirm zero regression, and</text>
+    <text x="20" y="108" fill="#CBD5E1" font-size="12.5" class="sans">document closure evidence.</text>
+    <text x="20" y="134" fill="#10B981" font-size="10.5" class="mono">RETEST &amp; ASSURANCE</text>
+  </g>
+</svg>
