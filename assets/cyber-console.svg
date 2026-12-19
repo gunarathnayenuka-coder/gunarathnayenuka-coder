@@ -40,9 +40,9 @@
       <text x="0" y="48" fill="#10B981">location<tspan fill="#64748B">:</tspan> <tspan fill="#CBD5E1">Sri Lanka</tspan></text>
 
       <text x="0" y="82" fill="#10B981">specializations<tspan fill="#64748B">:</tspan></text>
-      <text x="14" y="106" fill="#34D399">- <tspan fill="#E2E8F0">Web &amp; API Security (OWASP Top 10, AuthN/AuthZ)</tspan></text>
-      <text x="14" y="128" fill="#34D399">- <tspan fill="#E2E8F0">Vulnerability Assessment &amp; Remediation Retesting</tspan></text>
-      <text x="14" y="150" fill="#34D399">- <tspan fill="#E2E8F0">Linux Hardening, Cloudflare DNS &amp; Edge Security</tspan></text>
+      <text x="14" y="106" fill="#34D399">- <tspan fill="#E2E8F0">Bug Bounty &amp; AppSec (Intigriti, OWASP, AuthN/AuthZ)</tspan></text>
+      <text x="14" y="128" fill="#34D399">- <tspan fill="#E2E8F0">Cyber Ranges &amp; Offensive Labs (TryHackMe, PortSwigger)</tspan></text>
+      <text x="14" y="150" fill="#34D399">- <tspan fill="#E2E8F0">Linux Hardening, Cisco Network &amp; Cloudflare Defense</tspan></text>
       <text x="14" y="172" fill="#34D399">- <tspan fill="#E2E8F0">Secure Full-Stack Systems &amp; CI/CD Automation</tspan></text>
 
       <text x="0" y="206" fill="#10B981">doctrine<tspan fill="#64748B">:</tspan> <tspan fill="#FDE68A">"Authorized scope. Evidence over assumptions."</tspan></text>
