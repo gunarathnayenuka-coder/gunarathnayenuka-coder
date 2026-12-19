@@ -9,7 +9,7 @@
 </a>
 
 <p>
-  <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+  <a href="https://www.linkedin.com/in/yenuka-gunarathna-a97998360/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Yenuka%20Gunarathna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=04070D" alt="LinkedIn" />
   </a>
   <a href="mailto:gunarathnayenuka@gmail.com">
@@ -107,7 +107,7 @@
 <div align="center">
 
 <p>
-  <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+  <a href="https://www.linkedin.com/in/yenuka-gunarathna-a97998360/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Yenuka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05080F" alt="LinkedIn" />
   </a>
   <a href="mailto:gunarathnayenuka@gmail.com">
