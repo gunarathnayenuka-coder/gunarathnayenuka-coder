@@ -18,8 +18,8 @@
   <a href="https://www.intigriti.com" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty%20Research-10B981?style=for-the-badge&labelColor=04070D" alt="Intigriti Bug Bounty" />
   </a>
-  <a href="https://tryhackme.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/TryHackMe-Cyber%20Security%20Labs-EF4444?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=04070D" alt="TryHackMe" />
+  <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/TryHackMe-13%20Verified%20Badges-EF4444?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=04070D" alt="TryHackMe — 13 Verified Badges" />
   </a>
   <a href="https://portswigger.net/web-security" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/PortSwigger-Web%20Security%20Labs-FF6633?style=for-the-badge&logo=burpsuite&logoColor=FF6633&labelColor=04070D" alt="PortSwigger Web Security" />
@@ -45,6 +45,112 @@
 
 <div align="center">
   <img src="./assets/security-platforms.svg" width="100%" alt="Bug Bounty Research, TryHackMe Cyber Ranges, PortSwigger & Cisco Network Defense" />
+</div>
+
+<br />
+
+<div align="center">
+
+#### Verified TryHackMe Profile & Earned Badges (`@gunarathnayenuka` · 13 Badges)
+
+<a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
+  <img src="https://tryhackme-badges.s3.amazonaws.com/gunarathnayenuka.png" alt="TryHackMe Live Profile Badge — gunarathnayenuka" />
+</a>
+
+<br /><br />
+
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/aoc5sidequest1" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/aoc5sidequest1.png" width="54" alt="The Return of the Yeti" /><br />
+        <sub><b>The Return of the Yeti</b><br /><code>Epic · 0.5%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/iac-security" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/iacsecurity.png" width="54" alt="Terminated!" /><br />
+        <sub><b>Terminated! (IaC)</b><br /><code>Epic · 0.7%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/soc-level-up" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/soc-level-up.png" width="54" alt="SOC Level-Up" /><br />
+        <sub><b>SOC Level-Up</b><br /><code>Epic · 0.9%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/logging-legend" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/loganalysis.png" width="54" alt="Logging Legend" /><br />
+        <sub><b>Logging Legend</b><br /><code>Rare · 1.5%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/security-awareness" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/securityawareness.png" width="54" alt="Security Awareness" /><br />
+        <sub><b>Security Awareness</b><br /><code>Rare · 2.4%</code></sub>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/hash-cracker" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/hashcracker.png" width="54" alt="Hash Cracker" /><br />
+        <sub><b>Hash Cracker</b><br /><code>Rare · 3.5%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/ohsint" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/ohsint.png" width="54" alt="OhSINT" /><br />
+        <sub><b>OhSINT</b><br /><code>Rare · 3.5%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/soc-sim-100-percent-true-positive-rate" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/soc-sim-100-percent-true-positive-rate.png" width="54" alt="100% true positive rate" /><br />
+        <sub><b>100% True Positive</b><br /><code>Rare · 3.5%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/intro-to-security-engineering" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/introtosecurityengineering.svg" width="54" alt="Introduction to Security Engineering" /><br />
+        <sub><b>Intro to Security Eng.</b><br /><code>Rare · 3.6%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/soc-sim-first-scenario-completed" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/soc-sim-first-scenario-completed.png" width="54" alt="First scenario completed" /><br />
+        <sub><b>First SOC Scenario</b><br /><code>Rare · 4.3%</code></sub>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/careerreadybadge" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/careerready.png" width="54" alt="Cyber Ready" /><br />
+        <sub><b>Cyber Ready</b><br /><code>Rare · 4.9%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/soc-sim-first-alert-closed" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/soc-sim-first-alert-closed.png" width="54" alt="First alert closed" /><br />
+        <sub><b>First Alert Closed</b><br /><code>Rare · 5.6%</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/web-fund" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/webbed.png" width="54" alt="Webbed" /><br />
+        <sub><b>Webbed (HTTP)</b><br /><code>Common · 14.4%</code></sub>
+      </a>
+    </td>
+    <td align="center" colspan="2">
+      <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
+        <img src="https://img.shields.io/badge/Verify%20All%2013%20Badges-tryhackme.com%2Fp%2Fgunarathnayenuka-10B981?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=05080F" alt="Verify all badges on TryHackMe" />
+      </a>
+    </td>
+  </tr>
+</table>
+
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -122,8 +228,8 @@
   <a href="https://www.intigriti.com" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty-10B981?style=flat-square&labelColor=05080F" alt="Intigriti" />
   </a>
-  <a href="https://tryhackme.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/TryHackMe-Offensive%20%26%20Defensive%20Labs-EF4444?style=flat-square&logo=tryhackme&logoColor=white&labelColor=05080F" alt="TryHackMe" />
+  <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/TryHackMe-%40gunarathnayenuka%20%C2%B7%2013%20Badges-EF4444?style=flat-square&logo=tryhackme&logoColor=white&labelColor=05080F" alt="TryHackMe" />
   </a>
   <a href="https://portswigger.net/web-security" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/PortSwigger-AppSec%20Labs-FF6633?style=flat-square&logo=burpsuite&logoColor=FF6633&labelColor=05080F" alt="PortSwigger" />
