@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/gunarathnayenuka-coder">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1200&color=10B981&center=true&vCenter=true&width=800&lines=Securing+Digital+Systems.+Engineering+What's+Next.;Bug+Bounty+Research+%E2%80%A2+Web+%26+API+Security+%E2%80%A2+OWASP;TryHackMe+Cyber+Ranges+%E2%80%A2+Intigriti+%E2%80%A2+Responsible+Disclosure;Linux+Hardening+%E2%80%A2+Cisco+Network+Defense+%E2%80%A2+Secure+Full-Stack" alt="Cybersecurity, Bug Bounty, and TryHackMe specialization" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1200&color=10B981&center=true&vCenter=true&width=800&lines=Securing+Digital+Systems.+Engineering+What's+Next.;HTB+Script+Kiddie+%E2%80%A2+Lvl+34+Skilled+%E2%80%A2+44+Verified+Badges;Bug+Bounty+Research+%E2%80%A2+Web+%26+API+Security+%E2%80%A2+DFIR;Linux+Hardening+%E2%80%A2+Cisco+Network+Defense+%E2%80%A2+Secure+Full-Stack" alt="Cybersecurity, Hack The Box, Bug Bounty, and TryHackMe specialization" />
 </a>
 
 <p>
