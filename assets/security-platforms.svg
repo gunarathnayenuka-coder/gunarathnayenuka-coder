@@ -63,13 +63,13 @@
     <text x="22" y="100" fill="#FCA5A5" font-size="11.5" font-weight="600" class="mono">Offensive Red-Team &amp; Blue-Team Practice</text>
 
     <text x="22" y="128" fill="#94A3B8" font-size="12.5" class="sans">Continuous hands-on adversarial training across</text>
-    <text x="22" y="148" fill="#94A3B8" font-size="12.5" class="sans">HTB Academy &amp; TryHackMe: MITRE ATT&amp;CK, PKI,</text>
-    <text x="22" y="168" fill="#94A3B8" font-size="12.5" class="sans">Snort IDS, SOC Simulator triage, Android &amp; PCAP</text>
-    <text x="22" y="188" fill="#94A3B8" font-size="12.5" class="sans">forensics, log analysis, and security engineering.</text>
+    <text x="22" y="148" fill="#94A3B8" font-size="12.5" class="sans">HTB Labs, HTB Academy &amp; TryHackMe: DFIR</text>
+    <text x="22" y="168" fill="#94A3B8" font-size="12.5" class="sans">Sherlocks, Crypto/Reversing, MITRE ATT&amp;CK,</text>
+    <text x="22" y="188" fill="#94A3B8" font-size="12.5" class="sans">Snort IDS, SOC triage, and PCAP forensics.</text>
 
     <line x1="22" y1="212" x2="362" y2="212" stroke="#1E293B" stroke-width="1"/>
-    <text x="22" y="236" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">VERIFIED BADGES (37 TOTAL)</text>
-    <text x="22" y="254" fill="#FCA5A5" font-size="10.5" class="mono">20 HTB Academy  •  17 TryHackMe  •  SOC &amp; DFIR</text>
+    <text x="22" y="236" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">VERIFIED BADGES (40 TOTAL)</text>
+    <text x="22" y="254" fill="#FCA5A5" font-size="10.5" class="mono">23 Hack The Box  •  17 TryHackMe  •  DFIR &amp; SOC</text>
   </g>
 
   <!-- COLUMN 3: APPSEC ACADEMY & CISCO NETWORK DEFENSE -->
