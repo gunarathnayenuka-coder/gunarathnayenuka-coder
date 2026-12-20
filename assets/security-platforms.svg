@@ -68,8 +68,8 @@
     <text x="22" y="188" fill="#94A3B8" font-size="12.5" class="sans">Snort IDS, SOC triage, and PCAP forensics.</text>
 
     <line x1="22" y1="212" x2="362" y2="212" stroke="#1E293B" stroke-width="1"/>
-    <text x="22" y="236" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">VERIFIED BADGES (40 TOTAL)</text>
-    <text x="22" y="254" fill="#FCA5A5" font-size="10.5" class="mono">23 Hack The Box  •  17 TryHackMe  •  DFIR &amp; SOC</text>
+    <text x="22" y="236" fill="#E2E8F0" font-size="11" font-weight="600" class="mono">VERIFIED BADGES (44 TOTAL)</text>
+    <text x="22" y="254" fill="#FCA5A5" font-size="10.5" class="mono">27 HTB (Script Kiddie) • 17 TryHackMe • DFIR</text>
   </g>
 
   <!-- COLUMN 3: APPSEC ACADEMY & CISCO NETWORK DEFENSE -->

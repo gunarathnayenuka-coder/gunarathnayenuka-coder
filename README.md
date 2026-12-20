@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty%20Research-10B981?style=for-the-badge&labelColor=04070D" alt="Intigriti Bug Bounty" />
   </a>
   <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Hack%20The%20Box-23%20Verified%20Badges-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=04070D" alt="Hack The Box — 23 Verified Badges" />
+    <img src="https://img.shields.io/badge/Hack%20The%20Box-Script%20Kiddie%20%C2%B7%2027%20Badges-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=04070D" alt="Hack The Box — Script Kiddie · 27 Verified Badges" />
   </a>
   <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/TryHackMe-17%20Verified%20Badges-EF4444?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=04070D" alt="TryHackMe — 17 Verified Badges" />
@@ -54,15 +54,27 @@
 
 <div align="center">
 
-#### Verified Hack The Box Labs &amp; Academy Profile &amp; Earned Badges (`@Yenuka111` · 23 Badges · Level 25 Apprentice · 9,418 XP)
+#### Verified Hack The Box Labs &amp; Academy Profile &amp; Earned Badges (`@Yenuka111` · Script Kiddie · Level 34 Skilled · 27 Badges · 14,858+ XP)
 
 <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/HTB%20Profile-%40Yenuka111%20%C2%B7%20Level%2025%20Apprentice%20%C2%B7%209%2C418%20XP-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Hack The Box Profile — Yenuka111" />
+  <img src="https://img.shields.io/badge/HTB%20Profile-%40Yenuka111%20%C2%B7%20Script%20Kiddie%20%C2%B7%20Lvl%2034%20Skilled%20%C2%B7%2014%2C858%2B%20XP-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Hack The Box Profile — Yenuka111" />
 </a>
 
 <br /><br />
 
 <p>
+  <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/HTB%20Labs%20Rank-Script%20Kiddie%20(5.02%25%20Ownership)-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Script Kiddie — HTB Labs Rank" />
+  </a>
+  <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/HTB%20Labs-The%20Danger%20Zone%20(20%2B%20Challenges)-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="The Danger Zone — 20 Challenges" />
+  </a>
+  <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/HTB%20Labs-Cyber%20Bomb%20Defusal%20(Red%20Failure)-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Cyber Bomb Defusal — Red Failure" />
+  </a>
+  <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/HTB%20Labs-I%20See%20Movement%20(10%20Challenges)-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="I See Movement — 10 Challenges" />
+  </a>
   <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/HTB%20Labs-Investigator%20In%20The%20Making%20(5%20DFIR%20Sherlocks)-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Investigator In The Making — 5 DFIR Sherlocks" />
   </a>
@@ -411,7 +423,7 @@
     <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty-10B981?style=flat-square&labelColor=05080F" alt="Intigriti" />
   </a>
   <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Hack%20The%20Box-%40Yenuka111%20%C2%B7%2023%20Badges-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Hack The Box" />
+    <img src="https://img.shields.io/badge/Hack%20The%20Box-%40Yenuka111%20%C2%B7%20Script%20Kiddie%20%C2%B7%2027%20Badges-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Hack The Box" />
   </a>
   <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/TryHackMe-%40gunarathnayenuka%20%C2%B7%2017%20Badges-EF4444?style=flat-square&logo=tryhackme&logoColor=white&labelColor=05080F" alt="TryHackMe" />
