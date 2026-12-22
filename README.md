@@ -30,8 +30,8 @@
   <a href="https://portswigger.net/web-security" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/PortSwigger-Web%20Security%20Labs-FF6633?style=for-the-badge&logo=burpsuite&logoColor=FF6633&labelColor=04070D" alt="PortSwigger Web Security" />
   </a>
-  <a href="https://www.cisco.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Cisco-Network%20Defense-049FD9?style=for-the-badge&logo=cisco&logoColor=38BDF8&labelColor=04070D" alt="Cisco Network Defense" />
+  <a href="https://www.credly.com/users/yenuka-gunarathna" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Cisco%20Credly-Ethical%20Hacker%20%26%20Intro%20to%20Cyber-049FD9?style=for-the-badge&logo=cisco&logoColor=38BDF8&labelColor=04070D" alt="Cisco Credly Verified Certifications" />
   </a>
 </p>
 
@@ -56,6 +56,35 @@
 <br />
 
 <div align="center">
+
+#### Verified Cisco Networking Academy Certificates &amp; Credly Badges (Issued Dec 22, 2026)
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.credly.com/badges/577b93d4-75cc-4bd9-99e1-b581123b52fc/public_url" target="_blank" rel="noreferrer">
+        <img src="https://images.credly.com/size/680x680/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" width="96" alt="Cisco Ethical Hacker Credly Badge" /><br />
+        <b>Ethical Hacker — Cisco Networking Academy</b>
+      </a><br />
+      <sub>Methodological Pentesting · Exploitation · Reporting · Issued Dec 22, 2026</sub><br />
+      <a href="https://www.credly.com/badges/577b93d4-75cc-4bd9-99e1-b581123b52fc/public_url" target="_blank" rel="noreferrer">
+        <img src="https://img.shields.io/badge/Verify%20on%20Credly-Ethical%20Hacker-049FD9?style=flat-square&logo=credly&logoColor=white&labelColor=05080F" alt="Verify Ethical Hacker on Credly" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.credly.com/badges/9cee3ed2-a91a-414e-ab26-c7f223da858f/public_url" target="_blank" rel="noreferrer">
+        <img src="https://images.credly.com/size/680x680/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="96" alt="Cisco Introduction to Cybersecurity Credly Badge" /><br />
+        <b>Introduction to Cybersecurity — Cisco Networking Academy</b>
+      </a><br />
+      <sub>Cyber Threats · Organizational Defense · Network Security · Issued Dec 22, 2026</sub><br />
+      <a href="https://www.credly.com/badges/9cee3ed2-a91a-414e-ab26-c7f223da858f/public_url" target="_blank" rel="noreferrer">
+        <img src="https://img.shields.io/badge/Verify%20on%20Credly-Intro%20to%20Cybersecurity-10B981?style=flat-square&logo=credly&logoColor=white&labelColor=05080F" alt="Verify Introduction to Cybersecurity on Credly" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
 
 #### Verified Hack The Box Labs &amp; Academy Profile &amp; Earned Badges (`@Yenuka111` · Script Kiddie · Level 34 Skilled · 27 Badges · 14,858+ XP)
 
@@ -437,8 +466,8 @@
   <a href="https://portswigger.net/web-security" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/PortSwigger-AppSec%20Labs-FF6633?style=flat-square&logo=burpsuite&logoColor=FF6633&labelColor=05080F" alt="PortSwigger" />
   </a>
-  <a href="https://www.cisco.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Cisco-Networking%20%26%20Defense-049FD9?style=flat-square&logo=cisco&logoColor=38BDF8&labelColor=05080F" alt="Cisco" />
+  <a href="https://www.credly.com/users/yenuka-gunarathna" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Cisco%20Credly-Ethical%20Hacker%20%26%20Intro%20to%20Cyber-049FD9?style=flat-square&logo=cisco&logoColor=38BDF8&labelColor=05080F" alt="Cisco Credly Certifications" />
   </a>
 </p>
 
