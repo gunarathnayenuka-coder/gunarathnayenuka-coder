@@ -9,14 +9,17 @@
 </a>
 
 <p>
+  <a href="https://gunarathnayenuka-coder.github.io/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-gunarathnayenuka--coder.github.io-10B981?style=for-the-badge&logo=vercel&logoColor=10B981&labelColor=04070D" alt="Live Cybersecurity Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/yenuka-gunarathna-a97998360/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Yenuka%20Gunarathna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=04070D" alt="LinkedIn" />
   </a>
   <a href="mailto:gunarathnayenuka@gmail.com">
     <img src="https://img.shields.io/badge/Email-gunarathnayenuka%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=04070D" alt="Email" />
   </a>
-  <a href="https://www.intigriti.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty%20Research-10B981?style=for-the-badge&labelColor=04070D" alt="Intigriti Bug Bounty" />
+  <a href="https://app.intigriti.com/profile/yenuka_2006" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Intigriti-%40yenuka__2006%20%C2%B7%20Bug%20Bounty-10B981?style=for-the-badge&labelColor=04070D" alt="Intigriti Bug Bounty — yenuka_2006" />
   </a>
   <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Hack%20The%20Box-Script%20Kiddie%20%C2%B7%2027%20Badges-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=04070D" alt="Hack The Box — Script Kiddie · 27 Verified Badges" />
@@ -407,6 +410,9 @@
 <div align="center">
 
 <p>
+  <a href="https://gunarathnayenuka-coder.github.io/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Website%20%26%20CV-10B981?style=for-the-badge&labelColor=05080F" alt="Live Portfolio and CV" />
+  </a>
   <a href="https://www.linkedin.com/in/yenuka-gunarathna-a97998360/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Yenuka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05080F" alt="LinkedIn" />
   </a>
@@ -419,8 +425,8 @@
 </p>
 
 <p>
-  <a href="https://www.intigriti.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Intigriti-Bug%20Bounty-10B981?style=flat-square&labelColor=05080F" alt="Intigriti" />
+  <a href="https://app.intigriti.com/profile/yenuka_2006" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Intigriti-%40yenuka__2006%20%C2%B7%20Bug%20Bounty-10B981?style=flat-square&labelColor=05080F" alt="Intigriti" />
   </a>
   <a href="https://profile.hackthebox.com/profile/01a0cc21-2268-739f-9a96-1f65345930ca" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Hack%20The%20Box-%40Yenuka111%20%C2%B7%20Script%20Kiddie%20%C2%B7%2027%20Badges-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Hack The Box" />
