@@ -222,7 +222,7 @@
 #### Verified TryHackMe Profile & Earned Badges (`@gunarathnayenuka` · 17 Badges)
 
 <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/gunarathnayenuka.png" alt="TryHackMe Live Profile Badge — gunarathnayenuka" />
+  <img src="./assets/tryhackme-profile-card.svg" width="760" alt="TryHackMe Verified Profile — @gunarathnayenuka · 17 Verified Badges" />
 </a>
 
 <br /><br />
