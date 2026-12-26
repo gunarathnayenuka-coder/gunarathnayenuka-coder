@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/gunarathnayenuka-coder">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1200&color=10B981&center=true&vCenter=true&width=800&lines=Securing+Digital+Systems.+Engineering+What's+Next.;HTB+Script+Kiddie+%E2%80%A2+Lvl+34+Skilled+%E2%80%A2+44+Verified+Badges;Bug+Bounty+Research+%E2%80%A2+Web+%26+API+Security+%E2%80%A2+DFIR;Linux+Hardening+%E2%80%A2+Cisco+Network+Defense+%E2%80%A2+Secure+Full-Stack" alt="Cybersecurity, Hack The Box, Bug Bounty, and TryHackMe specialization" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1200&color=10B981&center=true&vCenter=true&width=800&lines=Securing+Digital+Systems.+Engineering+What's+Next.;HTB+Script+Kiddie+%E2%80%A2+Cisco+Ethical+Hacker+%E2%80%A2+47+Badges;Web+%26+API+Security+%E2%80%A2+Credential+Auditing+%E2%80%A2+Phishing+Defense;SOC+Triage+%E2%80%A2+DFIR+%E2%80%A2+Linux+Hardening+%E2%80%A2+Secure+Full-Stack" alt="Cybersecurity, Hack The Box, Cisco Ethical Hacker, and TryHackMe specialization" />
 </a>
 
 <p>
@@ -25,7 +25,7 @@
     <img src="https://img.shields.io/badge/Hack%20The%20Box-Script%20Kiddie%20%C2%B7%2027%20Badges-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=04070D" alt="Hack The Box — Script Kiddie · 27 Verified Badges" />
   </a>
   <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/TryHackMe-17%20Verified%20Badges-EF4444?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=04070D" alt="TryHackMe — 17 Verified Badges" />
+    <img src="https://img.shields.io/badge/TryHackMe-18%20Verified%20Badges-EF4444?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=04070D" alt="TryHackMe — 18 Verified Badges" />
   </a>
   <a href="https://portswigger.net/web-security" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/PortSwigger-Web%20Security%20Labs-FF6633?style=for-the-badge&logo=burpsuite&logoColor=FF6633&labelColor=04070D" alt="PortSwigger Web Security" />
@@ -251,10 +251,10 @@
 
 <br />
 
-#### Verified TryHackMe Profile & Earned Badges (`@gunarathnayenuka` · 17 Badges)
+#### Verified TryHackMe Profile & Earned Badges (`@gunarathnayenuka` · 18 Badges)
 
 <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
-  <img src="./assets/tryhackme-profile-card.svg" width="760" alt="TryHackMe Verified Profile — @gunarathnayenuka · 17 Verified Badges" />
+  <img src="./assets/tryhackme-profile-card.svg" width="760" alt="TryHackMe Verified Profile — @gunarathnayenuka · 18 Verified Badges" />
 </a>
 
 <br /><br />
@@ -364,14 +364,20 @@
       </a>
     </td>
     <td align="center" width="20%">
+      <a href="https://tryhackme.com/gunarathnayenuka/badges/soc-sim-five-scenarios-completed" target="_blank" rel="noreferrer">
+        <img src="https://assets.tryhackme.com/img/badges/soc-sim-five-scenarios-completed.png" width="52" alt="Five scenarios completed" /><br />
+        <sub><b>5 SOC Scenarios</b><br /><code>SOC Simulator</code></sub>
+      </a>
+    </td>
+    <td align="center" width="20%">
       <a href="https://tryhackme.com/gunarathnayenuka/badges/web-fund" target="_blank" rel="noreferrer">
         <img src="https://assets.tryhackme.com/img/badges/webbed.png" width="52" alt="Webbed" /><br />
         <sub><b>Webbed (HTTP)</b><br /><code>Common · 14.4%</code></sub>
       </a>
     </td>
-    <td align="center" colspan="3">
+    <td align="center" colspan="2">
       <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
-        <img src="https://img.shields.io/badge/Verify%20All%2017%20Badges-tryhackme.com%2Fp%2Fgunarathnayenuka-10B981?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=05080F" alt="Verify all 17 badges on TryHackMe" />
+        <img src="https://img.shields.io/badge/Verify%20All%2018%20Badges-tryhackme.com%2Fp%2Fgunarathnayenuka-10B981?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=05080F" alt="Verify all 18 badges on TryHackMe" />
       </a>
     </td>
   </tr>
@@ -461,7 +467,7 @@
     <img src="https://img.shields.io/badge/Hack%20The%20Box-%40Yenuka111%20%C2%B7%20Script%20Kiddie%20%C2%B7%2027%20Badges-9FEF00?style=flat-square&logo=hackthebox&logoColor=9FEF00&labelColor=05080F" alt="Hack The Box" />
   </a>
   <a href="https://tryhackme.com/p/gunarathnayenuka" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/TryHackMe-%40gunarathnayenuka%20%C2%B7%2017%20Badges-EF4444?style=flat-square&logo=tryhackme&logoColor=white&labelColor=05080F" alt="TryHackMe" />
+    <img src="https://img.shields.io/badge/TryHackMe-%40gunarathnayenuka%20%C2%B7%2018%20Badges-EF4444?style=flat-square&logo=tryhackme&logoColor=white&labelColor=05080F" alt="TryHackMe" />
   </a>
   <a href="https://portswigger.net/web-security" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/PortSwigger-AppSec%20Labs-FF6633?style=flat-square&logo=burpsuite&logoColor=FF6633&labelColor=05080F" alt="PortSwigger" />
